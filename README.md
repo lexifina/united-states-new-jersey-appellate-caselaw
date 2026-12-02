@@ -1,6 +1,6 @@
 # US case law: The intermediate appellate courts of New Jersey
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of New Jersey, United States, which global-law reads at `united-states/new-jersey-appellate/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of New Jersey, United States, which global-law reads at `united-states/new-jersey/appellate/caselaw/`.
 
 Every published opinion of the intermediate appellate courts of New Jersey in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 20,735 decisions from 1948-10-11 to the end of the source (N.J. Super., N.J. Tax, A.3d, B.R.).
